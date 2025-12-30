@@ -1,0 +1,5 @@
+{
+  "name": "MotoMaster Pro - Workshop Management System",
+  "description": "A comprehensive management system for motorcycle workshops including inventory control, sales, maintenance services, quotes, and financial dashboarding with BRL currency support.",
+  "requestFramePermissions": []
+}
